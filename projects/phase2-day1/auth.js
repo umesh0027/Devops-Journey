@@ -9,3 +9,5 @@
 function logout() {
     return { success: true }
 }
+ function validationToken(token) {
+return token === 'abc123' ; }
